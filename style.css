@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: black;
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    position: relative;
+}
+
+.score, .lives {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#start-button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#start-button:hover {
+    background-color: #45a049;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(20, 20px);
+    grid-template-rows: repeat(20, 20px);
+    background-color: black;
+    border: 2px solid blue;
+}
+
+.wall {
+    background-color: blue;
+}
+
+.dot {
+    position: relative;
+}
+
+.dot::after {
+    content: '•';
+    position: absolute;
+    color: white;
+    font-size: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.pacman {
+    background-color: yellow;
+    border-radius: 50%;
+    position: relative;
+}
+
+.ghost {
+    border-radius: 50% 50% 0 0;
+    position: relative;
+}
+
+.ghost.red { background-color: red; }
